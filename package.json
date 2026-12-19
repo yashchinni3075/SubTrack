@@ -1,0 +1,26 @@
+{
+  "name": "subtrack",
+  "version": "1.0.0",
+  "main": "server.mjs",
+  "scripts": {
+    "test": "node --test test.mjs",
+    "build": "vite build",
+    "start": "node --env-file-if-exists=.env server.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.94.0",
+    "mongoose": "^8.24.15",
+    "playwright-core": "^1.66.1",
+    "prettier": "^3.10.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "vite": "^6.4.6"
+  }
+}

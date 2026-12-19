@@ -1,0 +1,112 @@
+.password-field {
+  position: relative;
+}
+.password-field input {
+  padding-right: 74px;
+}
+.access .password-field button {
+  position: absolute;
+  right: 5px;
+  top: 10px;
+  width: auto;
+  margin: 0;
+  padding: 6px 10px;
+  border: 0;
+  color: var(--mute);
+  font-size: 13px;
+}
+.gateway {
+  min-height: 100vh;
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  align-content: center;
+  max-width: 900px;
+  padding: 36px 0;
+}
+.gateway article {
+  padding: clamp(24px, 5vw, 54px);
+  margin: 0;
+}
+.gateway .intro {
+  background:
+    radial-gradient(ellipse at bottom right, #9675ff, transparent 55%),
+    linear-gradient(135deg, #4223b8, #7048ed);
+  color: white;
+  border: 0;
+  border-radius: 24px 0 0 24px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+.intro strong {
+  font-size: 22px;
+}
+.intro strong svg {
+  width: 28px;
+  height: 28px;
+}
+.intro h1 {
+  font-size: clamp(36px, 4vw, 54px);
+  letter-spacing: -2px;
+  line-height: 1.04;
+  margin: 52px 0 22px;
+}
+.intro p {
+  font-size: 15px;
+}
+.gateway .access {
+  border-radius: 0 24px 24px 0;
+}
+.access button {
+  width: 100%;
+  margin-top: 10px;
+}
+.access .switch {
+  border: none;
+  color: #7356ee;
+}
+.dark .switch {
+  color: #beaaff;
+}
+.access small {
+  font-size: 14px;
+  margin-bottom: 18px;
+}
+nav .person {
+  max-width: 150px;
+  overflow: hidden;
+  text-overflow: ellipsis;
+  white-space: nowrap;
+}
+@media (max-width: 760px) {
+  .gateway {
+    grid-template-columns: 1fr;
+    max-width: 440px;
+  }
+  .gateway .intro {
+    border-radius: 20px 20px 0 0;
+  }
+  .intro h1,
+  .intro p,
+  nav .person {
+    display: none;
+  }
+  .gateway .access {
+    border-radius: 0 0 20px 20px;
+  }
+  nav button {
+    padding: 9px 6px;
+    font-size: 12px;
+  }
+  nav strong {
+    font-size: 16px;
+  }
+  nav strong b {
+    display: none;
+  }
+  nav {
+    height: auto;
+    min-height: 64px;
+    flex-wrap: wrap;
+  }
+}
